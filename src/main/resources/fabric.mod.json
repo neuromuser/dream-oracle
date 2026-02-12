@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "dream-oracle",
+  "version": "${version}",
+  "name": "Dream Oracle",
+  "description": "A Fabric mod",
+  "authors": [
+    "Neuromuser"
+  ],
+  "contact": {
+    "sources": "https://github.com/neuromuser/dream-oracle"
+  },
+  "license": "GPL-3.0",
+  "icon": "assets/dream-oracle/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.neuromuser.dreamoracle.DreamOracle"
+    ],
+    "client": [
+      "com.neuromuser.dreamoracle.DreamOracleClient"
+    ]
+  },
+  "mixins": [
+    "dream-oracle.mixins.json",
+    {
+      "config": "dream-oracle.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

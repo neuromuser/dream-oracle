@@ -1,0 +1,110 @@
+{
+  "music.bedsnerf.dream_aerie": {
+    "sounds": [
+      {
+        "name": "beds-nerf:music/dream_aerie",
+        "stream": true,
+        "volume": 0.6
+      }
+    ]
+  },
+  "music.bedsnerf.dream_floating": {
+    "sounds": [
+      {
+        "name": "beds-nerf:music/dream_floating",
+        "stream": true,
+        "volume": 0.6
+      }
+    ]
+  },
+  "music.bedsnerf.dream_memories": {
+    "sounds": [
+      {
+        "name": "beds-nerf:music/dream_memories",
+        "stream": true,
+        "volume": 0.6
+      }
+    ]
+  },
+  "music.bedsnerf.dream_mice_on_venus": {
+    "sounds": [
+      {
+        "name": "beds-nerf:music/dream_mice_on_venus",
+        "stream": true,
+        "volume": 0.6
+      }
+    ]
+  },
+  "music.bedsnerf.dream_subwoofer": {
+    "sounds": [
+      {
+        "name": "beds-nerf:music/dream_subwoofer",
+        "stream": true,
+        "volume": 0.6
+      }
+    ]
+  },
+  "music.bedsnerf.dream_sweden": {
+    "sounds": [
+      {
+        "name": "beds-nerf:music/dream_sweden",
+        "stream": true,
+        "volume": 0.6
+      }
+    ]
+  },
+  "music.bedsnerf.dream_wet_hands": {
+    "sounds": [
+      {
+        "name": "beds-nerf:music/dream_wet_hands",
+        "stream": true,
+        "volume": 0.6
+      }
+    ]
+  },
+  "music.bedsnerf.nightmare_11": {
+    "sounds": [
+      {
+        "name": "beds-nerf:music/nightmare_11",
+        "stream": true,
+        "volume": 0.7
+      }
+    ]
+  },
+  "music.bedsnerf.nightmare_13": {
+    "sounds": [
+      {
+        "name": "beds-nerf:music/nightmare_13",
+        "stream": true,
+        "volume": 0.7
+      }
+    ]
+  },
+  "music.bedsnerf.nightmare_5": {
+    "sounds": [
+      {
+        "name": "beds-nerf:music/nightmare_5",
+        "stream": true,
+        "volume": 0.7
+      }
+    ]
+  },
+  "music.bedsnerf.nightmare_ancestry": {
+    "sounds": [
+      {
+        "name": "beds-nerf:music/nightmare_ancestry",
+        "stream": true,
+        "volume": 0.7
+      }
+    ]
+  },
+  "music.bedsnerf.nightmare_stal": {
+    "sounds": [
+      {
+        "name": "beds-nerf:music/nightmare_stal",
+        "stream": true,
+        "volume": 0.7
+      }
+    ]
+  }
+}

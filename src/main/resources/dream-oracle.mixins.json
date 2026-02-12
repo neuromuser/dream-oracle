@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.neuromuser.dreamoracle.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "BlockSleep"
+  ],
+  "client": [
+    "MixinSleepingScreen"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
